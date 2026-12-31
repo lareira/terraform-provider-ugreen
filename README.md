@@ -27,17 +27,17 @@ provider "ugreen" {
 
 ## What it covers
 
-| Surface | Kind | Status |
-| --- | --- | --- |
-| `ugreen_user` | resource | local account CRUD, import by uid, sealed password delete |
-| `ugreen_users` | data source | the Control Panel's account listing |
-| `ugreen_user_group` | resource | planned |
-| `ugreen_shared_folder` (+ permissions) | resource/data source | planned |
-| storage (disks, pools, volumes) | data sources | planned |
-| iSCSI (LUN, target, group, settings) | resources | planned |
+Shipping today:
 
-Each slice lands only once the SDK exposes the operation, so the provider
-never talks to the API directly. See [ROADMAP.md](ROADMAP.md).
+- `ugreen` provider configuration: host, credentials, TLS pinning, and the `UGREEN_*` environment fallbacks
+- `ugreen_user` resource: local account CRUD, import by uid, read-modify-write updates, sealed-password delete
+- `ugreen_users` data source: the Control Panel's account listing
+
+Groups, shared folders and their ACLs, storage data sources, and iSCSI are
+next: the [epic in #1](https://github.com/lareira/terraform-provider-ugreen/issues/1)
+tracks each slice as a sub-issue, with its acceptance criteria and the SDK
+surface it consumes. Every slice lands only once `ugreen-go` models the
+operation, so the provider never talks to the API directly.
 
 ## Requirements
 

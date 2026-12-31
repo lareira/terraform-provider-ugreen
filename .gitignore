@@ -1,0 +1,15 @@
+# Terraform provider binary (built by goreleaser)
+/terraform-provider-ugreen
+/dist/
+
+# Terraform working directories and state
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+
+# Credentials and captures
+.env
+*.pem

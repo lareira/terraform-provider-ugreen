@@ -1,0 +1,20 @@
+terraform-provider-ugreen
+Copyright (c) 2026 jalvarezit (https://github.com/lareira)
+
+This software is licensed under the PolyForm Noncommercial License 1.0.0.
+See the LICENSE file for the full license text.
+
+Required Notice: Copyright jalvarezit (https://github.com/lareira)
+
+## Third-party notices
+
+Third-party components used by this project and their licenses:
+
+- `github.com/lareira/ugreen-go` — PolyForm Noncommercial 1.0.0 (the UGOS Pro SDK
+  this provider is built on)
+- `github.com/hashicorp/terraform-plugin-framework` and
+  `github.com/hashicorp/terraform-plugin-framework-validators` — MPL-2.0
+- `github.com/hashicorp/terraform-plugin-log` — MPL-2.0
+
+Terraform itself is licensed by HashiCorp under the BUSL-1.1; this repository
+only consumes the plugin protocol, it does not include Terraform source.
